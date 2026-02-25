@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Motivatsiyali Gaplar</title>
+    <meta
+      name="description"
+      content="Motivatsiyali Gaplar — har kuni ilhom beradigan kategoriyalangan motivatsion gaplar."
+    />
+
+    <!-- Google Fonts (toza va zamonaviy tipografiya) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <div class="bg__blob bg__blob--a"></div>
+      <div class="bg__blob bg__blob--b"></div>
+      <div class="bg__grain"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="brand" aria-label="Motivatsiyali   Gaplar">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">Motivatsiyali Gaplar</span>
+      </div>
+
+      <button
+        class="icon-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Dark mode ni yoqish/o‘chirish"
+        title="Dark mode"
+      >
+        <span class="icon-toggle__track" aria-hidden="true">
+          <span class="icon-toggle__thumb" aria-hidden="true"></span>
+        </span>
+        <span class="icon-toggle__label" id="themeLabel">Light</span>
+      </button>
+    </header>
+
+    <main class="shell">
+      <section class="card" aria-labelledby="title">
+        <div class="card__header">
+          <div>
+            <p class="eyebrow">Bugun o‘zingizni kuchli his qiling</p>
+            <h1 class="title" id="title">Motivatsiya generatori</h1>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="field">
+            <label class="label" for="nameInput">Ismingiz (ixtiyoriy)</label>
+            <div class="input">
+              <input
+                id="nameInput"
+                name="name"
+                type="text"
+                autocomplete="given-name"
+                placeholder="Masalan: Shohjaxon"
+                maxlength="32"
+              />
+              <span class="input__hint" aria-hidden="true">Enter</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label class="label" id="categoryLabel">Kategoriya</label>
+            </div>
+
+            <!-- Kategoriya: zamonaviy pill tugmalar -->
+            <div
+              class="segmented"
+              role="tablist"
+              aria-labelledby="categoryLabel"
+            >
+              <!-- Asosiy kategoriyalar (doim ko‘rinadi) -->
+              <button class="segmented__btn" type="button" role="tab" data-cat="Biznes">
+                Biznes
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-cat="Dasturchilar"
+              >
+                Dasturchilar
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-cat="Talabalar"
+              >
+                Talabalar
+              </button>
+              <button class="segmented__btn" type="button" role="tab" data-cat="Sport">
+                Sport
+              </button>
+              <button class="segmented__btn" type="button" role="tab" data-cat="Hayot">
+                Hayot
+              </button>
+
+              <!-- Qo‘shimcha kategoriyalar (davomini ko‘rish orqali) -->
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Liderlik"
+              >
+                Liderlik
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Shaxsiy rivojlanish"
+              >
+                Shaxsiy rivojlanish
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Iymon"
+              >
+                Iymon
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Sog‘liq"
+              >
+                Sog‘liq
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Oilaviy hayot"
+              >
+                Oilaviy hayot
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Do‘stlik"
+              >
+                Do‘stlik
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Ilm"
+              >
+                Ilm
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Sayohat"
+              >
+                Sayohat
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Moliyaviy savodxonlik"
+              >
+                Moliyaviy savodxonlik
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Ijodkorlik"
+              >
+                Ijodkorlik
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Mentorlik"
+              >
+                Mentorlik
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Yoshlar"
+              >
+                Yoshlar
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Muvaffaqiyat"
+              >
+                Muvaffaqiyat
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Intizom"
+              >
+                Intizom
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Vaqt"
+              >
+                Vaqt
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Ota-onalar"
+              >
+                Ota-onalar
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Til o‘rganish"
+              >
+                Til o‘rganish
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Texnologiya"
+              >
+                Texnologiya
+              </button>
+              <button
+                class="segmented__btn"
+                type="button"
+                role="tab"
+                data-extra="true"
+                data-cat="Sabr"
+              >
+                Sabr
+              </button>
+            </div>
+            <button class="segmented__more" type="button" id="toggleCategories">
+              Davomini ko‘rish
+            </button>
+          </div>
+        </div>
+
+        <div class="quote" aria-live="polite" aria-atomic="true">
+          <div class="quote__meta">
+            <span class="chip" id="activeCategoryChip">Hayot</span>
+          </div>
+
+          <p class="quote__text" id="quoteText">
+            Ilhom olish uchun kategoriya va tugmani tanlang.
+          </p>
+          <p class="quote__author" id="quoteAuthor" hidden>—</p>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn--primary" id="refreshBtn" type="button">
+            <span class="btn__shine" aria-hidden="true"></span>
+            Yangilash
+          </button>
+          <button class="btn btn--ghost" id="copyBtn" type="button">
+            Nusxa olish
+          </button>
+        </div>
+
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
